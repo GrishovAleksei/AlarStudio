@@ -1,0 +1,3 @@
+## 2024-12-17 - Stay Focused: One Optimization at a Time
+**Learning:** Mixing a bug fix with a performance optimization diluted the value of the change and introduced a regression. The code review correctly flagged this as "over-reaching." A performance boost should be a clean, atomic commit focused solely on the optimization.
+**Action:** In the future, I will identify and fix unrelated bugs in a separate, dedicated change. My optimization PRs will contain only the performance improvement and related code.
